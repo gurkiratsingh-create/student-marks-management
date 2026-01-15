@@ -17,8 +17,7 @@ A Python-based menu-driven application to manage student academic records.
 - Menu-driven programs
 
 ## How to Run
-```bash
-python main.py
+-python main.py
 
-Author 
+## Author 
 Gurkirat Singh

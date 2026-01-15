@@ -1,0 +1,6 @@
+# Ignore stored data
+data.json
+
+# Python cache
+__pycache__/
+*.pyc
